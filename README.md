@@ -3,7 +3,7 @@
 
 Search remembered storage, nearby dropped items, backpacks and recent item movements without leaving Valheim.
 
-**Version 0.1.2 · Client-only · No server installation needed**
+**Version 0.1.3 · Client-only · No server installation needed**
 
 ## 📦 Install
 
@@ -25,6 +25,7 @@ Names follow the game's language where available. Press **Escape**, the shortcut
 
 - **Last locations** — Matching items in remembered containers, on the ground and in your carried inventories.
 - **Observed history** — Transfers and other item changes your client observed.
+- **Filters & sorting** — Choose All, Storage, Ground or Carried, then sort by Nearest or Recent. Large searches use pages of 20 results.
 - **Locate local** — Closes the menu and marks a nearby remembered chest or dropped item with a pulsing gold ring and floating marker.
 - **View map** — Opens the map at the selected location with a highlighted marker.
 
@@ -46,6 +47,8 @@ The mod remembers containers you open or use through observed transfers, and ref
 
 A remembered location is **not proof of who moved an item**.
 
+Results show when each location was **last seen** and its distance from you. History events show when they were **observed**. These times describe your records, not a live guarantee that an item is still there.
+
 ### Dropped items
 
 Nearby dropped items appear as **Ground** locations. Their positions update as they roll or float, and your successful pickups remove their ground records.
@@ -53,6 +56,14 @@ Nearby dropped items appear as **Ground** locations. Their positions update as t
 Other players, automatic stacking and despawning can leave old records. A recorded item may no longer be there. Ground records are kept for **up to one real day**, with a limit of **300**.
 
 ## 🎨 Settings & personal history
+
+### Turn tracking on or off
+
+Open your **client configuration manager** (usually **F1**), find **Where Did I Put It? → General → Enabled**, and switch it on or off. The change applies during play without restarting.
+
+You can also press **Left Ctrl + F10** to toggle it. This shortcut works while tracking is off and can be changed in **Controls → ToggleEnabled**. A configuration manager is optional.
+
+While off, tracking, search and markers stop. **The mod stays installed and loaded**, so players can keep a required modpack mod without running its tracking. Saved history is kept and becomes available when enabled again. Actions while tracking is off are not recorded.
 
 Change the shortcut, window scale, local ping duration, history limits and observation distance through a configuration manager or:
 

@@ -1,6 +1,6 @@
 {
   "name": "WhereDidIPutIt",
-  "version_number": "0.1.2",
+  "version_number": "0.1.3",
   "website_url": "https://github.com/VariantCreator/WhereDidIPutIt",
   "description": "Find items in remembered chests, backpacks and on the ground. Local pings, map locations and personal history. Client-side mod, provided as-is.",
   "dependencies": ["denikson-BepInExPack_Valheim-5.4.2351"]

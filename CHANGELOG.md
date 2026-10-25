@@ -2,6 +2,14 @@
 
 Provided as-is.
 
+## 0.1.3
+
+- Turn tracking on or off during play from client settings or Left Ctrl + F10. Saved history is kept.
+- Reduce background tracking work and save history in the background.
+- Add nearest and recent sorting, location filters, and pages for large searches.
+- Show clearer last-seen times and distances.
+- Clear lingering menu tooltips and keep death records out of the Storage filter.
+
 ## 0.1.2
 
 - Fix competing mouse capture while the search menu is open.

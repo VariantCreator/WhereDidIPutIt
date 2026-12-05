@@ -3,7 +3,7 @@
 
 Search remembered storage, nearby dropped items, backpacks and recent item movements without leaving Valheim.
 
-**Version 0.1.3 · Client-only · No server installation needed**
+**Version 0.1.4 · Client-only · No server installation needed**
 
 ## 📦 Install
 

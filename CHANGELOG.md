@@ -2,6 +2,10 @@
 
 Provided as-is.
 
+## 0.1.4
+
+* Updated for Valheim 1.0.32.
+
 ## 0.1.3
 
 - Turn tracking on or off during play from client settings or Left Ctrl + F10. Saved history is kept.
